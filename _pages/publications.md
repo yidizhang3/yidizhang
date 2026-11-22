@@ -15,13 +15,13 @@ Examines how online hate emerges and spreads, and how social responses, includin
 
 - Yang, Y., Lange, R., **Zhang, Y**., & Walther, J. B. (2025). How social responses to online hate messages affect hatefulness. *New Media & Society*. [DOI](https://doi.org/10.1177/14614448251396951)
 
-- **Zhang, Y**. (under review). Strategy over source: How AI disclosure shapes perceptions of counterspeech. [Paper invited to revise and resubmit at journal]
+- **Zhang, Y**. (revision submitted). Strategy over source: How AI disclosure shapes perceptions of counterspeech. [Paper invited to revise and resubmit at journal]
 
 - **Zhang, Y**. (under review). Mapping methods in online hate research: A review, comparison, and future directions. [Paper invited to revise and resubmit at journal. 🏆 Top Student Paper award from Communication and Social Cognition Division of the National Communication Association (NCA2026)]
 
 - Walther, J. B., Li, Z., & **Zhang, Y**. (in press). Assessing the hatefulness of social media posts: A continuous measure of hate using generative AI. In _Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS)_.
 
-- Walther, J. B., **Zhang, Y**., Garcia, E., Mayeda, C., & Rosen, Z. (under review). Counterspeech effectiveness: A field experiment. [Paper submitted to a conference for presentation; paper submitted to journal for review]
+- Walther, J. B., Garcia, E., **Zhang, Y**., Mayeda, C., & Rosen, Z. (under review). Counterspeech effectiveness: A field experiment. [Paper submitted to a conference for presentation; paper submitted to journal for review]
 
 - **Zhang, Y**. (in progress). Everywhere and nowhere: A scoping review of anonymity in online hate research. [Extended abstract accepted at conference]
 
