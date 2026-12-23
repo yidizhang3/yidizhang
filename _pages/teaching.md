@@ -38,7 +38,7 @@ University of California, Santa Barbara
 - COMM89: Theories of Communication (Spring 2026, Spring 2024) 
 - COMM113: Media Effects on Individuals (Fall 2025)
 - COMM160OH: Perspectives on Online Hate Speech (Winter 2024) 
-- COMM1: Introduction to Communication (Fall 2023)
+- COMM1: Introduction to Communication (Fall 2023, Winter 2027)
 
 Michigan State University	
 - COM100: Human Communication (Spring 2023) 
